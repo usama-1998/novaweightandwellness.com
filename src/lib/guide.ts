@@ -4,9 +4,12 @@ type GuideLead = { firstName: string; email: string; phone: string };
 
 // Sends the free guide opt-in to GoHighLevel through an Inbound Webhook workflow.
 // Set GHL_GUIDE_WEBHOOK_URL in the hosting environment to the workflow's webhook URL.
-export const submitGuideLead = createServerFn({ method: "POST" })
-  .validator((data: GuideLead) => data)
-  .handler(async ({ data }) => {
+export const submitGuideLead = createServerFn({ method: "POST" }).handler(
+  async ({ data }: { data: GuideLead }) => {
+    if (!data || !data.firstName || !data.email || !data.phone) {
+      return { success: false, error: "invalid" };
+    }
+
     const webhookUrl = process.env.GHL_GUIDE_WEBHOOK_URL;
     if (!webhookUrl) {
       console.error("GHL_GUIDE_WEBHOOK_URL is not set. Free guide lead was not sent to GHL.");
@@ -37,4 +40,5 @@ export const submitGuideLead = createServerFn({ method: "POST" })
       console.error("Error sending free guide lead to GHL:", error);
       return { success: false, error: "network" };
     }
-  });
+  },
+);
