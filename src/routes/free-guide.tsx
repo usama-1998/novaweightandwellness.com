@@ -5,6 +5,7 @@ import { useState } from "react";
 import logo from "@/assets/novaleo-logo.png";
 import ebookMockup from '@/assets/ebook-mockup.jpg';
 import kathrynImage from '@/assets/hero-kathryn.webp';
+import { submitGuideLead } from "@/lib/guide";
 
 export const Route = createFileRoute("/free-guide")({
   head: () => ({
@@ -48,13 +49,31 @@ export const Route = createFileRoute("/free-guide")({
 
 function FreeGuide() {
   const [submitted, setSubmitted] = useState(false);
-  const [formData, setFormData] = useState({ email: "" });
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+  const [formData, setFormData] = useState({ firstName: "", email: "", phone: "" });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (formData.email) {
-      setSubmitted(true);
+    setError("");
+    const digits = formData.phone.replace(/\D/g, "");
+    if (!formData.firstName.trim() || !formData.email.trim()) {
+      setError("Please enter your first name and email.");
+      return;
     }
+    if (digits.length < 10 || digits.length > 15) {
+      setError("Please enter a valid phone number.");
+      return;
+    }
+    setSending(true);
+    try {
+      // The guide is shown even if the lead could not be sent, so a visitor is never blocked.
+      await submitGuideLead({ data: formData });
+    } catch (err) {
+      console.error(err);
+    }
+    setSending(false);
+    setSubmitted(true);
   };
 
   return (
@@ -138,28 +157,59 @@ function FreeGuide() {
                 <div className="max-w-lg w-full">
                   {!submitted ? (
                     <div className="animate-in fade-in duration-500 w-full space-y-3">
-                      <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row items-center gap-3 w-full">
-                        <div className="flex-1 w-full relative">
-                           <input
-                             type="email"
-                             id="email"
-                             required
-                             value={formData.email}
-                             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                             className="w-full rounded-full border border-border/80 bg-background/80 px-6 py-4 text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all shadow-sm backdrop-blur-md"
-                             placeholder="Email Address"
-                           />
+                      <form onSubmit={handleSubmit} className="flex flex-col gap-3 w-full">
+                        <div className="grid sm:grid-cols-2 gap-3">
+                          <input
+                            type="text"
+                            id="firstName"
+                            name="firstName"
+                            required
+                            autoComplete="given-name"
+                            value={formData.firstName}
+                            onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
+                            className="w-full rounded-full border border-border/80 bg-background/80 px-6 py-4 text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all shadow-sm backdrop-blur-md"
+                            placeholder="First Name"
+                          />
+                          <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            required
+                            autoComplete="tel"
+                            inputMode="tel"
+                            value={formData.phone}
+                            onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                            className="w-full rounded-full border border-border/80 bg-background/80 px-6 py-4 text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all shadow-sm backdrop-blur-md"
+                            placeholder="Phone Number"
+                          />
                         </div>
-                        
-                        <button 
-                          type="submit" 
-                          className="shimmer-btn relative w-full sm:w-auto flex items-center justify-center gap-2 py-4 px-8 bg-primary text-white rounded-full font-semibold shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 active:translate-y-0 border border-white/10 overflow-hidden transition-all duration-300 group"
+                        <input
+                          type="email"
+                          id="email"
+                          name="email"
+                          required
+                          autoComplete="email"
+                          value={formData.email}
+                          onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                          className="w-full rounded-full border border-border/80 bg-background/80 px-6 py-4 text-sm placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all shadow-sm backdrop-blur-md"
+                          placeholder="Email Address"
+                        />
+                        {error && (
+                          <p role="alert" className="text-xs text-red-600 ml-3">{error}</p>
+                        )}
+                        <button
+                          type="submit"
+                          disabled={sending}
+                          className="shimmer-btn relative w-full flex items-center justify-center gap-2 py-4 px-8 bg-primary text-white rounded-full font-semibold shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 active:translate-y-0 border border-white/10 overflow-hidden transition-all duration-300 group disabled:opacity-70"
                         >
-                          <span className="relative z-10 tracking-wider text-sm font-sans whitespace-nowrap">Download</span>
+                          <span className="relative z-10 tracking-wider text-sm font-sans whitespace-nowrap">{sending ? "Sending..." : "Download"}</span>
                           <Download className="relative z-10 h-4 w-4 group-hover:translate-y-[2px] transition-transform" />
                         </button>
                       </form>
                       <p className="text-[10px] text-muted-foreground/60 ml-3 font-medium">Your information is secure and will never be shared.</p>
+                      <p className="text-[10px] leading-snug text-muted-foreground/60 ml-3 font-medium">
+                        By clicking Download, you agree to receive emails and text messages from Novaleo Weight &amp; Wellness, including your guide and follow-up information. Message and data rates may apply. Reply STOP to opt out of texts at any time. See our <a href="/privacy-policy" className="underline">Privacy Policy</a>.
+                      </p>
                     </div>
                   ) : (
                     <div className="flex flex-col items-start py-2 animate-in slide-in-from-bottom-4 fade-in duration-500">
