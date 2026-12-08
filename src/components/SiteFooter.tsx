@@ -125,6 +125,16 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <a
+                href="https://www.designsforhealth.com/u/kathrynlong"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold"
+              >
+                Virtual Dispensary
+              </a>
+            </li>
+            <li>
               <Link to="/contact" className="hover:text-gold">
                 Contact
               </Link>

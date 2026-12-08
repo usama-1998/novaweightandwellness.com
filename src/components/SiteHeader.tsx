@@ -6,6 +6,8 @@ import { useBookingModal } from "./BookingModalContext";
 
 type NavItem = { to: string; hash?: string; label: string };
 
+const DISPENSARY_URL = "https://www.designsforhealth.com/u/kathrynlong";
+
 const nav: NavItem[] = [
   { to: "/about", label: "About" },
   { to: "/approach", label: "Approach" },
@@ -19,6 +21,20 @@ export function SiteHeader() {
   const { open: openBooking } = useBookingModal();
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur">
+      <div className="bg-primary text-primary-foreground text-xs sm:text-sm py-2 px-4 flex items-center justify-center gap-x-4 gap-y-1 flex-wrap">
+        <Link to="/free-guide" className="hover:opacity-90 transition-opacity">
+          <span className="font-semibold">Free guide:</span> What Your Labs Aren&apos;t Telling You.{" "}
+          <span className="underline underline-offset-2 whitespace-nowrap">Get it free &rarr;</span>
+        </Link>
+        <a
+          href={DISPENSARY_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden lg:inline border-l border-primary-foreground/30 pl-4 hover:opacity-90 transition-opacity"
+        >
+          Virtual Dispensary
+        </a>
+      </div>
       <div className="container-prose flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-2">
           <img src={logo} alt="Novaleo Weight & Wellness" className="h-14 w-auto" />
@@ -70,6 +86,15 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
+            <a
+              href={DISPENSARY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="text-base text-foreground"
+            >
+              Virtual Dispensary
+            </a>
             <a
               href="tel:+16168014648"
               onClick={() => setOpen(false)}
