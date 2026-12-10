@@ -18,6 +18,7 @@ import mucosalHeroImg from "@/assets/blog/mucosal-barrier-hero.webp";
 import gutHealthHeroImg from "@/assets/blog/gut-health-hero-woman-michigan-kitchen.webp";
 import cortisolHeroImg from "@/assets/blog/cortisol-burnout-hero-michigan-woman-evening.jpg";
 import functionalMedicineLegitHeroImg from "@/assets/blog/functional-medicine-legit-hero-woman-laptop-grand-rapids-kitchen-evening.webp";
+import peptidesHeroImg from "@/assets/blog/peptides-bpc-157-hero-woman-phone-kitchen-grand-rapids.webp";
 import { Clock, ArrowRight, Calendar } from "lucide-react";
 
 export const Route = createFileRoute("/blog/")({
@@ -61,6 +62,19 @@ export const Route = createFileRoute("/blog/")({
 });
 
 const articles = [
+  {
+    slug: "peptides-bpc-157-safety-women-michigan-wisconsin",
+    title: "Are Peptides Like BPC-157 Safe? An Honest Guide for Women in Michigan and Wisconsin",
+    excerpt:
+      "BPC-157 and other wellness peptides are everywhere in midlife women's feeds. A fully referenced guide for Michigan and Wisconsin women: what the animal and human evidence really shows, what the 2026 FDA and HHS decisions mean, what Michigan and Wisconsin pharmacy law requires, how to verify a prescriber and pharmacy, and what works instead for joint pain, sleep, and energy.",
+    image: peptidesHeroImg,
+    imageAlt:
+      "Woman in her late 40s at a kitchen table in a Grand Rapids, Michigan home on a cold autumn morning, scrolling on her phone with a skeptical expression",
+    category: "Peptides & Wellness Trends",
+    date: "December 10, 2026",
+    readTime: "121 min read",
+    author: "Kathryn Long, NP-C",
+  },
   {
     slug: "functional-medicine-legit-evidence-women-michigan-wisconsin",
     title:
@@ -383,7 +397,7 @@ function BlogIndex() {
           <p className="mt-6 text-sm text-muted-foreground">
             Browse by topic: Thyroid &amp; Autoimmunity · Telehealth &amp; Access · Cognitive Health &amp; Perimenopause ·
             PCOS &amp; Insulin Resistance · Sleep &amp; Anxiety · Hormone Therapy · Perimenopause &amp; Hormones ·
-            GLP-1 &amp; Weight Loss · Hot Flashes &amp; Menopause · Menopause &amp; Postmenopause · Hair &amp; Scalp Health · Menopause &amp; Metabolic Health · Gut Health &amp; Nutrition · Gut Health &amp; Functional Medicine · Gut Health &amp; Hormones · Stress, Cortisol &amp; Burnout · Functional Medicine. All 19 articles below are listed, newest first.
+            GLP-1 &amp; Weight Loss · Hot Flashes &amp; Menopause · Menopause &amp; Postmenopause · Hair &amp; Scalp Health · Menopause &amp; Metabolic Health · Gut Health &amp; Nutrition · Gut Health &amp; Functional Medicine · Gut Health &amp; Hormones · Stress, Cortisol &amp; Burnout · Functional Medicine · Peptides &amp; Wellness Trends. All 21 articles below are listed, newest first.
           </p>
         </div>
       </section>

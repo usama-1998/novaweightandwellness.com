@@ -94,6 +94,7 @@ function BlogComponent() {
         { slug: "perimenopause-in-your-30s-michigan-wisconsin", title: "Perimenopause Isn't Just an Over-40 Thing: The Complete Guide for Women in Their Mid-30s" },
         { slug: "hormonal-sleep-anxiety-women-michigan-wisconsin", title: "Why Can't I Sleep Anymore? The Hormonal Reason Behind Sleepless Nights and New Anxiety" },
         { slug: "menopause-postmenopause-weight-bones-heart-hot-flashes-michigan-wisconsin", title: "Menopause After 50: Why Your Weight, Bones, Heart, and Sleep Change, and What Actually Helps" },
+        { slug: "peptides-bpc-157-safety-women-michigan-wisconsin", title: "Are Peptides Like BPC-157 Safe? An Honest Guide for Women in Michigan and Wisconsin" },
       ]}
     >
       {/* Disclaimer */}
@@ -616,6 +617,9 @@ function BlogComponent() {
         </h3>
         <p className="text-lg leading-relaxed text-foreground/85 mb-5">
           Both Michigan and Wisconsin permit licensed providers to prescribe and manage bioidentical hormone therapy via telehealth, including the initial consultation, ongoing dose adjustments, and follow-up visits, as long as the provider holds an active license in the state where the patient is physically located at the time of the visit. This is not a workaround or a gray area. It is the standard, legal structure for telehealth care in both states, and it is what allows a woman in the Upper Peninsula or in rural Wisconsin dairy country to access the same level of hormone therapy expertise as someone living within driving distance of a major menopause specialty clinic in Ann Arbor or Milwaukee.
+        </p>
+        <p className="text-lg leading-relaxed text-foreground/85 mb-5">
+          Compounded hormone products raise the same verification questions as any compounded medication, so it is worth checking the prescriber's license and the dispensing pharmacy's license in your own state before you start. Our companion guide on <Link to={"/blog/peptides-bpc-157-safety-women-michigan-wisconsin" as any} className="text-secondary font-semibold hover:underline">peptides like BPC-157</Link> lays out that routine, including the Michigan and Wisconsin lookup tools, and it applies equally to a compounded hormone prescription.
         </p>
         <p className="text-lg leading-relaxed text-foreground/85 mb-5">
           Lab work, the baseline panel and the follow-up testing discussed in the testing section above, is completed at any Quest Diagnostics or Labcorp draw site, of which there are dozens across both states, from Traverse City and Marquette to Green Bay and Eau Claire. Results are then reviewed together over a secure telehealth visit, and prescriptions, whether for an FDA-approved patch filled at a local pharmacy or a compounded formulation shipped from a licensed compounding pharmacy, are sent electronically. For pellet insertion specifically, since it is a brief in-person procedure, telehealth practices either partner with a local clinician for the insertion itself or, more commonly, focus their own offering on the delivery methods that can be fully managed remotely, which is worth asking about directly if pellets are something you are specifically considering.

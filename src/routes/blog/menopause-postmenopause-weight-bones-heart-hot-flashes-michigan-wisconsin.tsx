@@ -301,6 +301,11 @@ function BlogComponent() {
           slug: "the-ultimate-guide-to-hormones-and-weight-resistance-over-40",
           title: "The Ultimate Guide to Hormones and Weight Resistance Over 40",
         },
+        {
+          slug: "peptides-bpc-157-safety-women-michigan-wisconsin",
+          title:
+            "Are Peptides Like BPC-157 Safe? An Honest Guide for Women in Michigan and Wisconsin",
+        },
       ]}
     >
       {/* Disclaimer */}
