@@ -298,6 +298,11 @@ function BlogComponent() {
           title:
             "Medical Weight Loss and Hormone Therapy: A City-by-City Guide for Michigan and Wisconsin",
         },
+        {
+          slug: "peptides-bpc-157-safety-women-michigan-wisconsin",
+          title:
+            "Are Peptides Like BPC-157 Safe? An Honest Guide for Women in Michigan and Wisconsin",
+        },
       ]}
     >
       {/* Disclaimer */}
@@ -1944,6 +1949,9 @@ function BlogComponent() {
           alt="A bathroom shelf crowded with many supplement bottles, a weekly pill organizer, and a glass of water in early morning light"
           caption="More bottles do not mean better care. Every product on the shelf should have a reason."
         />
+        <P>
+          One caution belongs here even though it goes beyond supplements. Injectable "peptides" such as BPC-157 are now marketed alongside supplements in many functional medicine and wellness settings, and they sit in a very different place on the evidence and regulatory map. A separate guide, <PL slug="peptides-bpc-157-safety-women-michigan-wisconsin">Are Peptides Like BPC-157 Safe?</PL>, grades that evidence and explains how to verify a prescriber and pharmacy in Michigan and Wisconsin.
+        </P>
         <P>
           Supplements deserve their own section because they are where functional medicine most
           often touches your wallet and your body at the same time, and because the rules that

@@ -36,6 +36,7 @@ import { Route as BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRouteImpo
 import { Route as BlogTheUltimateGuideToHormonesAndWeightResistanceOver40RouteImport } from './routes/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
 import { Route as BlogPerimenopauseInYour30sMichiganWisconsinRouteImport } from './routes/blog/perimenopause-in-your-30s-michigan-wisconsin'
 import { Route as BlogPerimenopauseBrainFogMemoryMichiganWisconsinRouteImport } from './routes/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
+import { Route as BlogPeptidesBpc157SafetyWomenMichiganWisconsinRouteImport } from './routes/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
 import { Route as BlogPcosWeightResistanceWomen30sMichiganWisconsinRouteImport } from './routes/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
 import { Route as BlogOzempicNotWorkingMichiganWisconsinWomenRouteImport } from './routes/blog/ozempic-not-working-michigan-wisconsin-women'
 import { Route as BlogNormalTshHypothyroidSymptomsMichiganWisconsinRouteImport } from './routes/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin'
@@ -193,6 +194,12 @@ const BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute =
     path: '/blog/perimenopause-brain-fog-memory-michigan-wisconsin',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute =
+  BlogPeptidesBpc157SafetyWomenMichiganWisconsinRouteImport.update({
+    id: '/blog/peptides-bpc-157-safety-women-michigan-wisconsin',
+    path: '/blog/peptides-bpc-157-safety-women-michigan-wisconsin',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute =
   BlogPcosWeightResistanceWomen30sMichiganWisconsinRouteImport.update({
     id: '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin',
@@ -331,6 +338,7 @@ export interface FileRoutesByFullPath {
   '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin': typeof BlogNormalTshHypothyroidSymptomsMichiganWisconsinRoute
   '/blog/ozempic-not-working-michigan-wisconsin-women': typeof BlogOzempicNotWorkingMichiganWisconsinWomenRoute
   '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin': typeof BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute
+  '/blog/peptides-bpc-157-safety-women-michigan-wisconsin': typeof BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
@@ -376,6 +384,7 @@ export interface FileRoutesByTo {
   '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin': typeof BlogNormalTshHypothyroidSymptomsMichiganWisconsinRoute
   '/blog/ozempic-not-working-michigan-wisconsin-women': typeof BlogOzempicNotWorkingMichiganWisconsinWomenRoute
   '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin': typeof BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute
+  '/blog/peptides-bpc-157-safety-women-michigan-wisconsin': typeof BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
@@ -422,6 +431,7 @@ export interface FileRoutesById {
   '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin': typeof BlogNormalTshHypothyroidSymptomsMichiganWisconsinRoute
   '/blog/ozempic-not-working-michigan-wisconsin-women': typeof BlogOzempicNotWorkingMichiganWisconsinWomenRoute
   '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin': typeof BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute
+  '/blog/peptides-bpc-157-safety-women-michigan-wisconsin': typeof BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
@@ -469,6 +479,7 @@ export interface FileRouteTypes {
     | '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin'
     | '/blog/ozempic-not-working-michigan-wisconsin-women'
     | '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
+    | '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
@@ -514,6 +525,7 @@ export interface FileRouteTypes {
     | '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin'
     | '/blog/ozempic-not-working-michigan-wisconsin-women'
     | '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
+    | '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
@@ -559,6 +571,7 @@ export interface FileRouteTypes {
     | '/blog/normal-tsh-hypothyroid-symptoms-michigan-wisconsin'
     | '/blog/ozempic-not-working-michigan-wisconsin-women'
     | '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
+    | '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
@@ -605,6 +618,7 @@ export interface RootRouteChildren {
   BlogNormalTshHypothyroidSymptomsMichiganWisconsinRoute: typeof BlogNormalTshHypothyroidSymptomsMichiganWisconsinRoute
   BlogOzempicNotWorkingMichiganWisconsinWomenRoute: typeof BlogOzempicNotWorkingMichiganWisconsinWomenRoute
   BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute: typeof BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute
+  BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute: typeof BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute
   BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute: typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   BlogPerimenopauseInYour30sMichiganWisconsinRoute: typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route: typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
@@ -803,6 +817,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/peptides-bpc-157-safety-women-michigan-wisconsin': {
+      id: '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
+      path: '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
+      fullPath: '/blog/peptides-bpc-157-safety-women-michigan-wisconsin'
+      preLoaderRoute: typeof BlogPeptidesBpc157SafetyWomenMichiganWisconsinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin': {
       id: '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
       path: '/blog/pcos-weight-resistance-women-30s-michigan-wisconsin'
@@ -973,6 +994,8 @@ const rootRouteChildren: RootRouteChildren = {
     BlogOzempicNotWorkingMichiganWisconsinWomenRoute,
   BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute:
     BlogPcosWeightResistanceWomen30sMichiganWisconsinRoute,
+  BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute:
+    BlogPeptidesBpc157SafetyWomenMichiganWisconsinRoute,
   BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute:
     BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute,
   BlogPerimenopauseInYour30sMichiganWisconsinRoute:

@@ -125,6 +125,7 @@ function BlogComponent() {
         { slug: "why-michigan-women-over-40-cant-lose-weight-feel-exhausted", title: "Why Can't I Lose Weight in My 40s? (And Why You're Always Tired)" },
         { slug: "gaining-weight-exhausted-after-40-wisconsin-women", title: "Gaining Weight and Exhausted After 40? What Every Wisconsin Woman Needs to Know" },
         { slug: "menopause-postmenopause-weight-bones-heart-hot-flashes-michigan-wisconsin", title: "Menopause After 50: Why Your Weight, Bones, Heart, and Sleep Change, and What Actually Helps" },
+        { slug: "peptides-bpc-157-safety-women-michigan-wisconsin", title: "Are Peptides Like BPC-157 Safe? An Honest Guide for Women in Michigan and Wisconsin" },
       ]}
     >
       {/* Disclaimer */}
@@ -685,6 +686,9 @@ function BlogComponent() {
         </p>
         <p className="text-lg leading-relaxed text-foreground/85 mb-5">
           However, the quality of telehealth GLP-1 prescribing varies enormously. Many telehealth weight loss platforms offer rapid, low-friction prescriptions with minimal baseline testing, no ongoing monitoring, and no integrated protocol for the hormonal and metabolic issues we have discussed throughout this article. For women in Traverse City, Eau Claire, Marquette, or La Crosse, the fact that you can get a GLP-1 prescription in fifteen minutes online does not mean you should, without a more comprehensive assessment first.
+        </p>
+        <p className="text-lg leading-relaxed text-foreground/85 mb-5">
+          Whatever route you choose, the same verification habits apply to any prescription injectable: confirm the prescriber's license in your state, confirm that the dispensing pharmacy is licensed to ship to you, and be skeptical of anything sold as a "research use only" product. In late 2026 FDA sent warning letters to dozens of telehealth companies over how they advertise compounded GLP-1 products, and it cited several sellers for offering an unapproved drug, retatrutide. Our guide to <Link to={"/blog/peptides-bpc-157-safety-women-michigan-wisconsin" as any} className="text-secondary font-semibold hover:underline">peptides like BPC-157 and gray-market injectables</Link> walks through that verification routine step by step for Michigan and Wisconsin women.
         </p>
         <p className="text-lg leading-relaxed text-foreground/85 mb-5">
           Novaleo provides telehealth functional medicine services across both Michigan and Wisconsin. Lab work is completed at any Quest Diagnostics or Labcorp location, of which there are dozens across both states, from Detroit and Grand Rapids to Green Bay and Duluth. All appointments are conducted via secure, HIPAA-compliant video. Whether you are in Ann Arbor, Appleton, Flint, Fond du Lac, Saginaw, or Superior, you have access to the same level of comprehensive functional medicine care without leaving home.
