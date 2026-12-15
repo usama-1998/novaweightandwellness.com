@@ -69,7 +69,7 @@ const services: Service[] = [
         </p>
       </>
     ),
-    bookUrl: BOOK_BASE + "WER4b0E4SngvZFdtcTdsd1NYek8xZz09",
+    bookUrl: "/book-free-assessment-call",
   },
   {
     id: "intake",
