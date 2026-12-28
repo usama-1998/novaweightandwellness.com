@@ -33,6 +33,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRouteImport } from './routes/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
+import { Route as BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRouteImport } from './routes/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
 import { Route as BlogTheUltimateGuideToHormonesAndWeightResistanceOver40RouteImport } from './routes/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
 import { Route as BlogPerimenopauseInYour30sMichiganWisconsinRouteImport } from './routes/blog/perimenopause-in-your-30s-michigan-wisconsin'
 import { Route as BlogPerimenopauseBrainFogMemoryMichiganWisconsinRouteImport } from './routes/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
@@ -174,6 +175,12 @@ const BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute =
   BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRouteImport.update({
     id: '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted',
     path: '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute =
+  BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRouteImport.update({
+    id: '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin',
+    path: '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route =
@@ -342,6 +349,7 @@ export interface FileRoutesByFullPath {
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
+  '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin': typeof BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute
   '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted': typeof BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -388,6 +396,7 @@ export interface FileRoutesByTo {
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
+  '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin': typeof BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute
   '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted': typeof BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute
   '/blog': typeof BlogIndexRoute
 }
@@ -435,6 +444,7 @@ export interface FileRoutesById {
   '/blog/perimenopause-brain-fog-memory-michigan-wisconsin': typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   '/blog/perimenopause-in-your-30s-michigan-wisconsin': typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
+  '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin': typeof BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute
   '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted': typeof BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute
   '/blog/': typeof BlogIndexRoute
 }
@@ -483,6 +493,7 @@ export interface FileRouteTypes {
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
+    | '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
     | '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
     | '/blog/'
   fileRoutesByTo: FileRoutesByTo
@@ -529,6 +540,7 @@ export interface FileRouteTypes {
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
+    | '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
     | '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
     | '/blog'
   id:
@@ -575,6 +587,7 @@ export interface FileRouteTypes {
     | '/blog/perimenopause-brain-fog-memory-michigan-wisconsin'
     | '/blog/perimenopause-in-your-30s-michigan-wisconsin'
     | '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40'
+    | '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
     | '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
     | '/blog/'
   fileRoutesById: FileRoutesById
@@ -622,6 +635,7 @@ export interface RootRouteChildren {
   BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute: typeof BlogPerimenopauseBrainFogMemoryMichiganWisconsinRoute
   BlogPerimenopauseInYour30sMichiganWisconsinRoute: typeof BlogPerimenopauseInYour30sMichiganWisconsinRoute
   BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route: typeof BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route
+  BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute: typeof BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute
   BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute: typeof BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -794,6 +808,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
       fullPath: '/blog/why-michigan-women-over-40-cant-lose-weight-feel-exhausted'
       preLoaderRoute: typeof BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin': {
+      id: '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
+      path: '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
+      fullPath: '/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin'
+      preLoaderRoute: typeof BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/the-ultimate-guide-to-hormones-and-weight-resistance-over-40': {
@@ -1002,6 +1023,8 @@ const rootRouteChildren: RootRouteChildren = {
     BlogPerimenopauseInYour30sMichiganWisconsinRoute,
   BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route:
     BlogTheUltimateGuideToHormonesAndWeightResistanceOver40Route,
+  BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute:
+    BlogWhyAreMyPeriodsSoHeavyAt45MichiganWisconsinRoute,
   BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute:
     BlogWhyMichiganWomenOver40CantLoseWeightFeelExhaustedRoute,
   BlogIndexRoute: BlogIndexRoute,

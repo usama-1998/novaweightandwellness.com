@@ -216,6 +216,10 @@ function BlogComponent() {
       faqSchema={faqSchema}
       relatedPosts={[
         {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
+        {
           slug: "perimenopause-brain-fog-memory-michigan-wisconsin",
           title: "Why Can't I Remember Anything Anymore? Perimenopausal Brain Fog vs. Something More Serious",
         },

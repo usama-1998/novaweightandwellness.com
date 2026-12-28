@@ -90,6 +90,10 @@ function BlogComponent() {
       breadcrumbTitle="Complete Guide to Bioidentical Hormone Therapy"
       faqSchema={faqSchema}
       relatedPosts={[
+        {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
         { slug: "the-ultimate-guide-to-hormones-and-weight-resistance-over-40", title: "The Ultimate Guide to Hormones and Weight Resistance Over 40" },
         { slug: "perimenopause-in-your-30s-michigan-wisconsin", title: "Perimenopause Isn't Just an Over-40 Thing: The Complete Guide for Women in Their Mid-30s" },
         { slug: "hormonal-sleep-anxiety-women-michigan-wisconsin", title: "Why Can't I Sleep Anymore? The Hormonal Reason Behind Sleepless Nights and New Anxiety" },

@@ -274,6 +274,10 @@ function BlogComponent() {
       faqSchema={faqSchema}
       relatedPosts={[
         {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
+        {
           slug: "bioidentical-hormone-therapy-guide-michigan-wisconsin",
           title:
             "The Complete Guide to Bioidentical Hormone Therapy: Risks, Benefits, and What Actually Happens",
