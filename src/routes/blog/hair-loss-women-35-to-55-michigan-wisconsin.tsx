@@ -660,6 +660,10 @@ function BlogComponent() {
       faqSchema={faqSchema}
       relatedPosts={[
         {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
+        {
           slug: "normal-tsh-hypothyroid-symptoms-michigan-wisconsin",
           title:
             "My TSH is 'Normal' But I'm Freezing, Losing Hair, and Exhausted: Why Standard Thyroid Tests Fail Women in Their 30s & 40s",
@@ -1024,7 +1028,14 @@ function BlogComponent() {
             </>,
             <>
               Note your menstrual pattern: how heavy your periods are, how many days, and any change
-              in cycle length. Heavy periods matter enormously for iron.
+              in cycle length. Heavy periods matter enormously for iron. If yours have changed, read{" "}
+              <a
+                href="/blog/why-are-my-periods-so-heavy-at-45-michigan-wisconsin"
+                className="text-secondary font-semibold hover:underline"
+              >
+                why periods get so heavy at 45
+              </a>
+              .
             </>,
             <>
               Keep a rough count of shed hairs for one week, always at the same time of day, such as

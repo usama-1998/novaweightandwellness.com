@@ -264,6 +264,10 @@ function BlogComponent() {
       faqSchema={faqSchema}
       relatedPosts={[
         {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
+        {
           slug: "hormonal-sleep-anxiety-women-michigan-wisconsin",
           title:
             "Why Can't I Sleep Anymore? The Hormonal Reason Behind Sleepless Nights and New Anxiety",

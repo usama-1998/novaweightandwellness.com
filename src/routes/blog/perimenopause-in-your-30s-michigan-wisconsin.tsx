@@ -108,6 +108,10 @@ function BlogComponent() {
       breadcrumbTitle="Perimenopause in Your Mid-30s"
       faqSchema={faqSchema}
       relatedPosts={[
+        {
+          slug: "why-are-my-periods-so-heavy-at-45-michigan-wisconsin",
+          title: "Why Are My Periods So Heavy at 45?",
+        },
         { slug: "pcos-weight-resistance-women-30s-michigan-wisconsin", title: "PCOS in Your 30s: Why Weight Loss Feels Impossible and What Actually Helps" },
         { slug: "hormonal-sleep-anxiety-women-michigan-wisconsin", title: "Why Can't I Sleep Anymore? The Hormonal Reason Behind Sleepless Nights and New Anxiety" },
         { slug: "bioidentical-hormone-therapy-guide-michigan-wisconsin", title: "The Complete Guide to Bioidentical Hormone Therapy: Risks, Benefits, and What Actually Happens" },
